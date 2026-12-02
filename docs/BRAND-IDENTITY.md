@@ -1,10 +1,25 @@
-# iTrustAI brand decision — approved
-Official primary logo: **Concept 2 — IT Monogram**, a silver/white stylized **IT** in a purple-accented hexagonal shield with an AI eye and orbit. Tagline: **AI Watching AI**. Visual theme: dark charcoal, silver/white, electric purple.
-## Usage
-- Use the official IT monogram for the website header, favicon, primary wordmark, primary social profile and product identity. Website vector source: `site/assets/it-shield.svg` and `site/assets/itrustai-wordmark.svg`. These are simplified SVG interpretations of the selected concept; match final merch artwork to approved proportions.
-- **Preserve all original concept boards as alternative shirt, hat, sticker and USB *design ideas*.** None replaces the primary business logo.
-- Google Drive: `ITRUSTAI-SHARED/Brand Concepts/` contains `Concept-1-Cyber-Shield.png`, `Concept-2-Official-IT-Monogram.png`, `Concept-3-AI-Radar.png`, and `Concept-4-Guardian-Shield.png`.
-- Merchandise may feature alternate motifs, but each product should include the primary iTrustAI wordmark or a clear attribution. Never imply a different design is the official logo.
-- The generated concept-board PNGs are **visual mockups, not print-ready vector masters**. For production, create true transparent-background vector art, simplify tiny details for embroidery, verify legibility at hat size, choose print colors, and review any marks for potential conflicts.
+# iTrustAI official brand — selected
+**Primary identity:** Concept #2, silver/white **IT monogram** inside a purple hexagonal shield with eye/orbit.
+**Name:** iTrustAI · **Tagline:** AI Watching AI.
+**Colors:** charcoal/black, electric purple, silver/white.
+
+Website source assets: `site/assets/it-shield.svg`, `site/assets/itrustai-wordmark.svg`. These are scalable simplified SVG interpretations, not a production-perfect tracing of the concept board.
+
+## Website NOW
+- Apply official IT mark to header, favicon, hero animation and footer.
+- Preserve futuristic purple/black cybersecurity theme and beginner-friendly language.
+- Present cybersecurity assistance, education/local AI and seven $1.99 digital toolkits (checkout only once deliverables have been tested).
+- **Do not display or sell apparel, hats, shirts, stickers, or other merchandise on the website yet.**
+
+## Merchandise LATER
+All four original image concepts are retained privately in Google Drive:
+`ITRUSTAI-SHARED/Brand Concepts/`
+- Concept 1 Cyber Shield
+- **Concept 2 Official IT Monogram**
+- Concept 3 AI Radar
+- Concept 4 Guardian Shield
+
+Concepts 1, 3, 4 can inspire future shirt/hat/sticker designs; they are *not* alternate primary corporate logos. Do not delete them. Images are mockups, not print-ready embroidery/print assets. Print-on-demand integration and vendor selection are deferred until user asks.
+
 ## Hermes handoff
-Retain this decision in `CURRENT.md`. Keep all four concept boards; do not delete alternatives. Use official logo on site and treat other ideas as optional merch art. Do not publish unapproved merch or connect a paid fulfillment service before owner review.
+Work on site and $1.99 digital downloads first, not merchandising. Commit each feature to the GitHub branch and test prior to deployment.

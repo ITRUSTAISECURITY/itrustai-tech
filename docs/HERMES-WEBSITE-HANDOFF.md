@@ -33,3 +33,11 @@ Site files: `site/index.html`, `site/styles.css`, `site/main.js`, `site/assets/i
 - `#journey` shows a public high-level learning timeline without private technical evidence. Preserve this and expand only with owner-approved, verifiable lessons.
 - Private journey master log should contain dated actions, setup versions, results, screenshots (redacted), commands, costs, failures, fixes and links to evidence. Keep private unless reviewed for publication. Do not publish private client findings or credentials.
 - User wants functional, secure and interactive website to demonstrate tonight. Testing and live deployment are still pending; do not claim it is live until visiting `itrustai.tech` confirms current version.
+
+## Production security gate (priority)
+- Use an up-to-date supported hosting stack. Apply TLS/HTTPS, redirect HTTP, secure authentication with MFA, least-privilege admin accounts, tested backups and rollback. Keep WordPress/core/plugins/themes patched; remove unused plugins.
+- Set security response headers through the **actual host**: a tested, least-privilege Content-Security-Policy (begin Report-Only if necessary), X-Content-Type-Options: nosniff, Referrer-Policy, suitable Permissions-Policy; use HSTS only after confirming HTTPS is fully operational for covered hostnames. Do not add conflicting meta-tag 'security headers' as a substitute for server config.
+- No client-side passwords/API keys/Stripe secret keys. Stripe checkout and delivery must use provider-hosted flows or an authenticated backend, enforce CSRF protection where applicable, validate and rate-limit contact/intake requests, add spam protection with privacy-aware defaults, and protect downloadable files against public direct-link bypass.
+- Confirm correct robots/sitemap, legal privacy/refund terms and phone/email data before public launch. No fabricated testimonials, certifications, grades or live-service claims.
+- Run source/lint tests, mobile and keyboard QA, browser CSP console review, external security-header check and TLS check on **owned domain only**, and verify website manually after deployment. Record proof and rollback plan.
+- No arbitrary-domain scanning from the public browser. Authorization requests require ownership/consent and clearly scoped manual review before any active tests.

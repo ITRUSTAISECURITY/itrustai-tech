@@ -26,3 +26,10 @@ Site files: `site/index.html`, `site/styles.css`, `site/main.js`, `site/assets/i
 - Scope and written authorization required for any pen test. Do not place third-party vulnerabilities, client assessment files, secrets, passwords or customer details in this PUBLIC repo.
 - Commits on separate branch -> reviewed PR -> approved merge/deployment.
 - Keep communication simple, minimize tokens, and do not duplicate work.
+
+## Added: public security check and learning journey
+- `#security-check` is a **local, interactive educational checklist**, not a scanner or security grade. Never label percentage as actual vulnerability severity or website safety. An authenticated, authorized testing backend and transparent scoring methodology would be needed before any real security grade claim.
+- New assessment inquiry path uses existing contact form. **The contact destination is still unconfigured and does NOT send leads.** Fix this before launch.
+- `#journey` shows a public high-level learning timeline without private technical evidence. Preserve this and expand only with owner-approved, verifiable lessons.
+- Private journey master log should contain dated actions, setup versions, results, screenshots (redacted), commands, costs, failures, fixes and links to evidence. Keep private unless reviewed for publication. Do not publish private client findings or credentials.
+- User wants functional, secure and interactive website to demonstrate tonight. Testing and live deployment are still pending; do not claim it is live until visiting `itrustai.tech` confirms current version.

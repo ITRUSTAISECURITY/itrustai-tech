@@ -1,6 +1,8 @@
 # iTrustAI official brand — selected
 **Primary identity:** Concept #2, silver/white **IT monogram** inside a purple hexagonal shield with eye/orbit.
-**Name:** iTrustAI · **Tagline:** AI Watching AI.
+**Name:** iTrustAI · **Approved public tagline:** Learn AI. Build More. Stay Secure.
+**Flyer headline:** Curious About AI? Your Journey Starts Here.
+**Prior tagline:** AI Watching AI is no longer the preferred public-facing slogan.
 **Colors:** charcoal/black, electric purple, silver/white.
 
 Website source assets: `site/assets/it-shield.svg`, `site/assets/itrustai-wordmark.svg`. These are scalable simplified SVG interpretations, not a production-perfect tracing of the concept board.
@@ -23,3 +25,11 @@ Concepts 1, 3, 4 can inspire future shirt/hat/sticker designs; they are *not* al
 
 ## Hermes handoff
 Work on site and $1.99 digital downloads first, not merchandising. Commit each feature to the GitHub branch and test prior to deployment.
+
+## Public positioning approved December 5, 2026
+- Welcoming, beginner-first AI learning, practical tools and tutorials, starting a business idea, website building, cybersecurity and a transparent personal journey.
+- Invite users to follow and explore content, not just buy security services.
+- Bradenton, Florida and surrounding areas. Retain 7 planned $1.99 toolkit guides but do not claim unavailable checkout or courses are live.
+- Use website URL itrustai.tech on 100-copy flyer pilot. Add QR after target page is working; do not invent social handles or contact info.
+- **Important correction:** User has said the current simplified SVG is NOT confirmed as the exact desired logo from their phone image. Do not assume Concept #2 or change logo until exact image is confirmed.
+- Keep merchandise for later. Avoid WordPress; GitHub/Hostinger preferred.
